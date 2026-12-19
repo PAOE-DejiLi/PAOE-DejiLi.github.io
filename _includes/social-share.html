@@ -13,11 +13,14 @@
 
   <button type="button" class="btn btn--wechat js-wechat-share" title="{% if page.lang == 'zh' %}分享到微信{% else %}Share on WeChat{% endif %}"><i class="fab fa-weixin" aria-hidden="true"></i><span>{% if page.lang == 'zh' %} 微信{% else %} WeChat{% endif %}</span></button>
 
+  <button type="button" class="btn btn--copy js-copy-link" data-copied-label="{% if page.lang == 'zh' %}已复制{% else %}Copied!{% endif %}" title="{% if page.lang == 'zh' %}复制本页链接{% else %}Copy link to this page{% endif %}"><i class="fas fa-link" aria-hidden="true"></i><span>{% if page.lang == 'zh' %} 复制链接{% else %} Copy link{% endif %}</span></button>
+
   <dialog class="wechat-share-dialog" id="wechat-share-dialog" aria-labelledby="wechat-share-dialog-title">
     <button type="button" class="wechat-share-dialog__close" aria-label="{% if page.lang == 'zh' %}关闭{% else %}Close{% endif %}">&times;</button>
     <h3 class="wechat-share-dialog__title" id="wechat-share-dialog-title">{% if page.lang == 'zh' %}分享到微信{% else %}Share on WeChat{% endif %}</h3>
     <div class="wechat-share-dialog__qr" id="wechat-share-dialog-qr"></div>
     <p class="wechat-share-dialog__hint">{% if page.lang == 'zh' %}打开微信“扫一扫”，扫描二维码打开此页，然后点右上角“···”分享给朋友。{% else %}Scan the QR code with WeChat to open this page, then use the “···” menu to share it.{% endif %}</p>
+    <button type="button" class="btn btn--copy js-copy-link wechat-share-dialog__copy" data-copied-label="{% if page.lang == 'zh' %}已复制{% else %}Copied!{% endif %}"><i class="fas fa-link" aria-hidden="true"></i><span>{% if page.lang == 'zh' %} 复制链接{% else %} Copy link{% endif %}</span></button>
   </dialog>
 
   <script src="{{ base_path }}/assets/js/qrcode-generator.js"></script>
@@ -49,6 +52,57 @@
     if (close) close.addEventListener('click', function () { dialog.close(); });
     dialog.addEventListener('click', function (event) {
       if (event.target === dialog) dialog.close();
+    });
+  })();
+  </script>
+  <script>
+  (function () {
+    var buttons = document.querySelectorAll('.js-copy-link');
+    if (!buttons.length) return;
+
+    function fallbackCopy(text) {
+      var textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      textarea.setSelectionRange(0, textarea.value.length);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+      document.body.removeChild(textarea);
+      return ok;
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).catch(function () {
+          if (!fallbackCopy(text)) throw new Error('copy failed');
+        });
+      }
+      if (fallbackCopy(text)) return Promise.resolve();
+      return Promise.reject(new Error('copy failed'));
+    }
+
+    Array.prototype.forEach.call(buttons, function (btn) {
+      var timer = null;
+      btn.addEventListener('click', function () {
+        var label = btn.querySelector('span');
+        var original = label ? label.textContent : '';
+        copyText(window.location.href.split('#')[0]).then(function () {
+          if (label) label.textContent = ' ' + (btn.getAttribute('data-copied-label') || 'Copied!');
+          btn.classList.add('is-copied');
+          clearTimeout(timer);
+          timer = setTimeout(function () {
+            if (label) label.textContent = original;
+            btn.classList.remove('is-copied');
+          }, 2000);
+        }).catch(function () {
+          window.prompt('Copy this link:', window.location.href.split('#')[0]);
+        });
+      });
     });
   })();
   </script>

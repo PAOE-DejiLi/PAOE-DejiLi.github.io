@@ -394,3 +394,11 @@ $wechat-color: #07c160;
   line-height: 1.5;
   color: mix(#fff, $gray, 25%);
 }
+
+.wechat-share-dialog__copy {
+  margin-top: 0.85em;
+}
+
+.btn.is-copied {
+  background-color: #2f8f5b;
+}
