@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Deji Li's Website"
 title_separator          : "-"
 name                     : &name "Deji Li"
-description              : &description "Doctoral student at Waseda University Japan"
+description              : &description "Doctoral student at Waseda University, Japan"
 url                      : https://paoe-dejili.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "PAOE-DejiLi/PAOE-DejiLi.github.io"
@@ -48,7 +48,7 @@ staticman:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
   path                   : # blank (default) uses feed.xml
-  # hide                   : ture
+  # hide                   : true
 
 # SEO Related
 # google_site_verification :
@@ -85,7 +85,7 @@ analytics:
 author:
   name             : "Deji Li"
   avatar           : "My_Photo.jpg"
-  bio              : "Doctroal student"
+  bio              : "Doctoral student"
   location         : "Waseda University, Japan"
   employer         :
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"

@@ -20,14 +20,14 @@ Education
 
 ***
 
-Research Interest
+Research Interests
 ======
 * **Photonic nanostructures:**          
   * Designing and evaluating photonic nanostructures including trivial and non-trivial photonic crystals.
 * **Ultra-compact Silicon photonic devices:**         
-  * Designing high-performance ultra-compact silicon photonics devices (modulators, switches, and etc.) using slow-light waveguides.          
+  * Designing high-performance ultra-compact silicon photonics devices (modulators, switches, etc.) using slow-light waveguides.          
 * **On-chip silicon photonics optical signal processing and optical computing:**         
-  * Developing photonic integrated circuits for signal processing and optical computing. (e.g., optical logical gates)          
+  * Developing photonic integrated circuits for signal processing and optical computing. (e.g., optical logic gates)          
 <!-- * Silicon photonic devices: -->
   <!-- * Developing and analyzing high-performance on-chip optoelectronic devices. -->
 
@@ -39,15 +39,15 @@ Research Projects/Topics
   
 ***
 
-Work experience
+Work Experience
 ======
-* **Spring 2019**: Lab administrator in Collage Innovation&Competition Laboratory
+* **Spring 2019**: Lab administrator in the College Innovation & Competition Laboratory
   * Sichuan University, China
   <!-- * Duties included: Experiment equipment maintenance, CNC and 3D printing safety management and operation instructions, and PCB design and 3D modeling instructions -->
 
 ***
 
-* **Fall 2020 - Spring 2022**: Teaching Assistant in multi-courses
+* **Fall 2020 - Spring 2022**: Teaching Assistant for multiple courses
   * Courses: 
     * Opto-electronic Integrated Circuits
     * Optical Semiconductor Devices
@@ -127,32 +127,32 @@ Talks
 ======
 **Deji Li**, and Kiyoto Takahata          
 ***Ultra-compact and High-efficiency Silicon Photonic Devices Utilizing Photonic Crystal Slow-light Phase Shifter***          
-The 18h International collaboration Symposium on Information, Production and Systems (ISIPS 2024)          
+The 18th International Collaboration Symposium on Information, Production and Systems (ISIPS 2024)          
 
 ***
 
 **Deji Li**, and Kiyoto Takahata          
 ***Design of a silicon photonic crystal slow light waveguide in perturbed kagome lattice with a step taper for efficient light coupling***          
-The 17h International collaboration Symposium on Information, Production and Systems (ISIPS 2023)          
+The 17th International Collaboration Symposium on Information, Production and Systems (ISIPS 2023)          
 
 ***
 
 **Deji Li**, and Kiyoto Takahata          
 ***Design of a silicon photonic crystal slow-light waveguide with a wide low-dispersion bandwidth***          
-The 16th International collaboration Symposium on Information, Production and Systems (ISIPS 2022)  
+The 16th International Collaboration Symposium on Information, Production and Systems (ISIPS 2022)  
 ***Best presentation award***
 
 ***
 
 **Deji Li**, and Kiyoto Takahata          
 ***Dispersion engineering of kagome lattice Si photonic crystal waveguide***          
-The 15th International collaboration Symposium on Information, Production and Systems (ISIPS 2021)          
+The 15th International Collaboration Symposium on Information, Production and Systems (ISIPS 2021)          
 
 ***
 
 Liang DONG, **Deji Li**, and Kiyoto Takahata          
 ***Design of mode size converter on SOI waveguide for improvement of coupling efficiency and misalignment tolerance with single-mode fiber***          
-The 14th International collaboration Symposium on Information, Production and Systems (ISIPS 2020)          
+The 14th International Collaboration Symposium on Information, Production and Systems (ISIPS 2020)          
 
 ***  
 

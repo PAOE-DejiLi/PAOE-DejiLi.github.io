@@ -22,13 +22,13 @@ main:
   #   url: /markdown/
 
 Tools_Links:
-  - title: "Softwares"
+  - title: "Software"
     children:
       - title: "COMSOL Multiphysics"
         url: https://www.comsol.jp/
       - title: "Ansys Lumerical"
         url: https://www.lumerical.com/
-      - title: "Synopsys Rsoft"
+      - title: "Synopsys RSoft"
         url: https://www.synopsys.com/ja-jp/optical-solutions/rsoft-photonic-device-tools.html
       - title: "MIT MEEP"
         url: https://github.com/NanoComp

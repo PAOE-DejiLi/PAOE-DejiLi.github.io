@@ -2,12 +2,12 @@
 layout: archive
 title: "Publications"
 permalink: /publications/
-author_profile: ture
+author_profile: true
 header:
   overlay_image: https://paoe-dejili.github.io/assets/images/laura-ockel-qOx9KsvpqcM-unsplash.jpg
   caption: "Photo credit: [**UnsplashのLaura Ockelが撮影した写真**](https://unsplash.com/ja/%E5%86%99%E7%9C%9F/qOx9KsvpqcM)"
 comments: false
-class: wide
+classes: wide
 ---
 
 <!-- {% if author.googlescholar %}
@@ -28,7 +28,7 @@ class: wide
 ***Design and numerical analysis of a silicon-based Mach-Zehnder interferometer optical switch using an ultracompact perturbed kagome lattice slow-light phase shifter***          
 [2026 Japanese Journal of Applied Physics, vol. 65, Art. no. 112005](https://iopscience.iop.org/article/10.35848/1347-4065/ae6ea7)       
 
-**Abstract:** Silicon (Si)-based compact Mach–Zehnder interferometer (MZI) optical switches are critical components in high-density photonic integrated circuits. Electro-optic (EO) MZI optical switches can achieve nanosecond-level switching, but they typically require phase shifters several hundred micrometers long. We previously reported a solution to this problem: an MZI switch that employed a Si-based EO phase shifter using a photonic crystal slow-light waveguide in a perturbed kagome lattice. This design achieved an ultracompact length and fast switching. However, it suffered from a large insertion loss (IL) exceeding 7 dB. In this study, the doping profile in the slow-light phase shifter is modified to reduce the IL to 3.12 dB or less. Detailed numerical analysis further revealed improved ultrahigh modulation efficiency with a half-wave voltage-length product of only 1.53 × 10<sup>-3</sup> V·cm, enabling an ultracompact phase shifter length of 15 μm while maintaining a switching time of 16.2 ns or less..
+**Abstract:** Silicon (Si)-based compact Mach–Zehnder interferometer (MZI) optical switches are critical components in high-density photonic integrated circuits. Electro-optic (EO) MZI optical switches can achieve nanosecond-level switching, but they typically require phase shifters several hundred micrometers long. We previously reported a solution to this problem: an MZI switch that employed a Si-based EO phase shifter using a photonic crystal slow-light waveguide in a perturbed kagome lattice. This design achieved an ultracompact length and fast switching. However, it suffered from a large insertion loss (IL) exceeding 7 dB. In this study, the doping profile in the slow-light phase shifter is modified to reduce the IL to 3.12 dB or less. Detailed numerical analysis further revealed improved ultrahigh modulation efficiency with a half-wave voltage-length product of only 1.53 × 10<sup>-3</sup> V·cm, enabling an ultracompact phase shifter length of 15 μm while maintaining a switching time of 16.2 ns or less.
 
 ***
 
@@ -72,7 +72,7 @@ phase shifter of 22 µm is numerically studied. The modulator exhibits an ultra-
 ***Power-efficient 2 × 2 Si Mach-Zehnder interferometer optical switch utilizing compact slow-light phase shifter***          
 [2024 IEEE Silicon Photonics Conference](https://ieeexplore.ieee.org/document/10543281)           
 
-**Abstract:** A novel Si Mach-Zehnder interferometer optical switch is numerically studied. Through utilizing the photonic crystal waveguide in the perturbed kagome lattice with a high group index, a compact phase shifter of 17.7 um is designed, and a low switching power of 305 uW is confirmed.
+**Abstract:** A novel Si Mach-Zehnder interferometer optical switch is numerically studied. Through utilizing the photonic crystal waveguide in the perturbed kagome lattice with a high group index, a compact phase shifter of 17.7 µm is designed, and a low switching power of 305 µW is confirmed.
 
 ***
 
@@ -82,7 +82,7 @@ phase shifter of 22 µm is numerically studied. The modulator exhibits an ultra-
 
 Wenkai Yang, **Deji Li**, Takaaki Kakitsuka, and Kiyoto Takahata          
 ***Numerical Demonstration of Silicon Micro-Ring Modulator with X-Interleaved PN Junction for High Modulation Efficiency***          
-[2023 Acia Communications and Photonics Conference and Exhibition](https://ieeexplore.ieee.org/abstract/document/10369178)          
+[2023 Asia Communications and Photonics Conference and Exhibition](https://ieeexplore.ieee.org/abstract/document/10369178)          
 
 **Abstract:** In order to improve the modulation efficiency of a silicon-based carrier-depletion micro-ring modulator (MRM), a 3D X-interleaved PN junction structure is introduced in the modulation region. The static and dynamic performance of the proposed MRM is compared with the MRM with the previously reported lateral-zigzag PN junction using numerical simulation. Compared to the lateral-zigzag type MRM, the proposed MRM exhibits a 16.7% higher modulation efficiency of 70-pm/V and 2-GHz narrower 3-dB bandwidth of 31-GHz at the bias voltage of −1.0 V. Despite the slightly narrower bandwidth, non-return-to-zero (NRZ) modulation operation indicates that the X-interleaved type MRM can provide 1.7 dB larger dynamic extinction ratio of 4.46 dB at 40-Gbit/s operation with 1.0-V pp driving voltage due to its higher modulation efficiency. It also consumes a 38% lower power of 16.36 fJ/bit to generate a 40-Gbit/s optical signal with an extinction ratio of 4.77 dB. These results indicate that the MRM with X-interleaved PN junction has a potential for application in large-scale high-speed photonic integrated circuits.
 
@@ -94,9 +94,9 @@ Wenkai Yang, **Deji Li**, Takaaki Kakitsuka, and Kiyoto Takahata
 
 Zihan Yang, **Deji Li**, and Kiyoto Takahata          
 ***Design of a MMI-Based All-Optical AND-NAND-NOT and NOR-OR Multilogic Gate for Binary-Phase-Shift-Keyed Signal***          
-[2022 Acia Communications and Photonics Conference and Exhibition](https://ieeexplore.ieee.org/abstract/document/10088751)          
+[2022 Asia Communications and Photonics Conference and Exhibition](https://ieeexplore.ieee.org/abstract/document/10088751)          
 
-**Abstract:** All optical multilogic gate functions, AND, NAND, NOT, NOR, and OR, are numerically demonstrated with an identical 3×3 multimode interference coupler. A contrast ratio of greater than 9.5 dB is achieved for all functions.
+**Abstract:** All-optical multilogic gate functions, AND, NAND, NOT, NOR, and OR, are numerically demonstrated with an identical 3×3 multimode interference coupler. A contrast ratio of greater than 9.5 dB is achieved for all functions.
 
 ***
 
