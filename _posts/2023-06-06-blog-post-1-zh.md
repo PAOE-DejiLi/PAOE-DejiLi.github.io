@@ -43,10 +43,10 @@ sidebar:
 
 # 书籍与课程
 
-* **[MIT Joannopoulos 研究组](http://ab-initio.mit.edu/about.html)**
+* **[Joannopoulos Research Group at MIT](http://ab-initio.mit.edu/about.html)**
 
-1. 书籍《Photonic Crystals: Molding the Flow of Light》 **[链接](http://ab-initio.mit.edu/book/)**
-2. 课程讲义 **[链接](http://ab-initio.mit.edu/photons/tutorial/)**
+1. "Photonic Crystals: Molding the Flow of Light" **[链接](http://ab-initio.mit.edu/book/)**
+2. 课程和讲义 **[链接](http://ab-initio.mit.edu/photons/tutorial/)**
 
 <!-- The basic knowledge of photonic crystal is summarized on their group website. Reading books, checking lecture slides and demos are helpful. -->
 
@@ -54,7 +54,7 @@ sidebar:
 
 * **YouTube 课程**
 
-1. 使用光子晶体的电路（来自 NTT） **[链接](https://www.youtube.com/watch?v=to21DMDmR54&t=11s)**
+1. 使用光子晶体的设计（NTT） **[链接](https://www.youtube.com/watch?v=to21DMDmR54&t=11s)**
 2. NanoHub-U 频道：Nanophotonic modeling **[链接](https://www.youtube.com/watch?v=MajJX27I2BM&list=PLtkeUZItwHK7THwQcs3D48lfEAe-fDiBn&index=1)**
 
 <!-- NanoHub-U also has their own website,([Link](https://nanohub.org/)) There are some lectures and tools, I'm not familiar with this site so if you are interested, please check it. -->
@@ -99,7 +99,7 @@ sidebar:
 | 学习难度     | 有示例 | 示例较少 | 有示例 |         
                     
 
-**注意：** 如果你自己或实验室已有授权，这些软件包的建模界面会更好用。 
+**注意：** 如果你自己或实验室已有授权，这些软件的建模界面会更好用。 
 
 ***
 
@@ -129,9 +129,9 @@ sidebar:
 
 ***
 
-### 3. 其他强大的开源工具
+### 3. 其他开源工具
 
- **[Fan Group 开发的软件](https://github.com/fancompute)**        
+ **[Software developed by fan group](https://github.com/fancompute)**        
  **[GDSFactory](https://github.com/gdsfactory/gdsfactory)**        
 
 
@@ -155,11 +155,6 @@ sidebar:
 | 硅光子学   | [Silicon Photonics Design: From Devices to Systems](https://www.cambridge.org/core/books/silicon-photonics-design/BF3CF13E8542BCE67FD2BBC7104ECEAB) |
 
 
-# 结语
-
 <!-- Compare with other optical device simulations, the simulation of photonic crystal is 'HEAVY LOAD' because nanostructures require a high-quality mesh/resolution.  -->
 
-光子晶体的评估是一项充满挑战的任务。
-
-**希望你在科研中找到乐趣，保重。**
 

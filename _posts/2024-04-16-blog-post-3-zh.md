@@ -25,7 +25,6 @@ sidebar:
   - title: "MEEP"
     image: MEEP.png
     image_alt: "MEEP 图片"
-    text: "图片来自 MEEP Wiki"
 toc: true
 ---
 # 前言 
@@ -34,7 +33,7 @@ toc: true
 
 **[说明]**：关于 Ubuntu 与 Windows Subsystem for Linux（WSL）上的 Meep 安装，上述中文博客 [Meep教程(1)](https://zhuanlan.zhihu.com/p/162148062) 中已有很好的总结，建议参考。         
 
-**<font color=blue>[说明]：使用 Linux 桌面的读者，即使不用 WSL，也可以按以下步骤操作。</font>**         
+**<font color=blue>[说明]：使用 Linux 桌面的同学，即使不用 WSL，也可以按以下步骤操作。</font>**         
 
 ***
 
@@ -173,6 +172,5 @@ pip install jupyterlab
 
 ***
 # 安装完成
-##  <font color=red>开始愉快地编程吧</font>
 
 

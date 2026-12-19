@@ -3,7 +3,7 @@ lang: zh
 alt_url: /
 layout: archive
 permalink: /zh/
-title: "欢迎访问李德佶的网站"
+title: "Welcome to Deji Li's Web"
 # excerpt: "“The science of today is the technology of tomorrow.” – Edward Teller"
 header:
   overlay_image: https://paoe-dejili.github.io/assets/images/laura-ockel-qOx9KsvpqcM-unsplash.jpg
@@ -11,7 +11,7 @@ header:
 author_profile: true
 ---
 
-关于我
+About me
 ======
 我目前是日本早稻田大学光电子集成系统实验室的博士研究生，主要研究慢光波导（例如光子晶体缺陷波导）以及超紧凑、高性能硅基光子器件的设计与评估。
 
@@ -23,7 +23,7 @@ author_profile: true
 ======
 在本网站中，我将分享使用 COMSOL Multiphysics 和 MIT MEEP 软件包分析光子纳米结构的经验。在「博客」中，我会总结一些教程。希望这个网站能对需要帮助的科研人员有所帮助。
 
-**享受物理与光子学之旅**
+**ENJOY YOUR JOURNEY IN PHYSICS AND PHOTONICS**
 
 ***
 
@@ -39,7 +39,7 @@ author_profile: true
   * [COMSOL Multiphysics](https://www.comsol.jp/models)
   * [MIT Meep](https://github.com/NanoComp)
   * [Ansys Lumerical](https://optics.ansys.com/hc/en-us#kb-anchor)
-  * [斯坦福大学 Fan Group 的实用软件](https://web.stanford.edu/group/fan/)
+  * [Useful software from Fan Group (Stanford Univ.)](https://web.stanford.edu/group/fan/)
   * [GDSFactory](https://gdsfactory.github.io/gdsfactory/)
 * 学术搜索引擎：
   * [IEEE Xplore](https://ieeexplore.ieee.org/Xplore/home.jsp)
