@@ -10,4 +10,4 @@ comments: false
 
 {% include base_path %}
 {% include moments-list.html %}
-<script src="{{ base_path }}/assets/js/moments.js" defer></script>
+<script src="{{ base_path }}/assets/js/moments.js?v={{ site.time | date: '%s' }}" defer></script>
