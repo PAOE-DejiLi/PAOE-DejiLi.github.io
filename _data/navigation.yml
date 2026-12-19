@@ -22,13 +22,13 @@ main:
   #   url: /markdown/
 
 main_zh:
-  - title: "Publications"
+  - title: "论文"
     url: /zh/publications/
 
-  - title: "Blog Posts"
+  - title: "博客"
     url: /zh/year-archive/
 
-  - title: "CV"
+  - title: "简历"
     url: /zh/cv/
 
 Tools_Links:
@@ -49,3 +49,20 @@ Tools_Links:
       - title: "Fan Group at Stanford Univ."
         url: https://web.stanford.edu/group/fan/
 
+Tools_Links_zh:
+  - title: "软件"
+    children:
+      - title: "COMSOL Multiphysics"
+        url: https://www.comsol.jp/
+      - title: "Ansys Lumerical"
+        url: https://www.lumerical.com/
+      - title: "Synopsys RSoft"
+        url: https://www.synopsys.com/ja-jp/optical-solutions/rsoft-photonic-device-tools.html
+      - title: "MIT MEEP"
+        url: https://github.com/NanoComp
+  - title: "研究组"
+    children:
+      - title: "MIT Joannopoulos 研究组"
+        url: http://ab-initio.mit.edu/about.html
+      - title: "斯坦福大学 Fan Group"
+        url: https://web.stanford.edu/group/fan/

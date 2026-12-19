@@ -1,14 +1,14 @@
 ---
 lang: zh
 alt_url: /posts/2023/06/Introduction-1/
-title: 'Recommended information before starting to learn and analyze photonic crystals.'
+title: '开始学习与分析光子晶体前的推荐资料'
 excerpt: ""
 date: 2023-06-06
 permalink: /zh/posts/2023/06/Introduction-1/
 
 header:
   overlay_image: https://paoe-dejili.github.io/assets/images/Blog_images2.jpg
-  caption: "Photo credit: [**UnsplashのNASAが撮影した写真**](https://unsplash.com/ja/%E5%86%99%E7%9C%9F/Q1p7bh3SHj8)"   
+  caption: "图片来源：[**Unsplash 的 NASA 摄影作品**](https://unsplash.com/ja/%E5%86%99%E7%9C%9F/Q1p7bh3SHj8)"   
 tags:
   - Introduction
   - Simulation 
@@ -23,15 +23,13 @@ classes: wide
 
 
 sidebar:
-    title: "Useful links"
-    nav: Tools_Links
+    title: "常用链接"
+    nav: Tools_Links_zh
 
 ---
-（中文）
+# 前言 
 
-# Foreword 
-
-The details of the basic knowledge will not be summarized. I strongly recommend the book from MIT "Photonic Crystals: Molding the Flow of Light". Learning basic knowledge is sometimes 'boring' and I recommend you to do some simulations while learning basic knowledge.
+这里不会详细总结基础知识。我强烈推荐 MIT 的《Photonic Crystals: Molding the Flow of Light》一书。学习基础知识有时会显得有些枯燥，建议大家在学习基础知识的同时动手做一些仿真。
 
 <!-- The main task in my research is Si-based 2D photonic crystals on the SOI platform in the on-chip application. The examples in the following blogs are mainly 2D photonic crystals -->
 
@@ -43,21 +41,21 @@ The details of the basic knowledge will not be summarized. I strongly recommend 
 
 我建议在学习基础知识的时候穿插一些仿真工作，这样既能避免学习的无聊，也可以加深一些对光子晶体的理解。 -->
 
-# Books and Lectures
+# 书籍与课程
 
-* **[Joannopoulos Research Group at MIT](http://ab-initio.mit.edu/about.html)**
+* **[MIT Joannopoulos 研究组](http://ab-initio.mit.edu/about.html)**
 
-1. Book "Photonic Crystals: Molding the Flow of Light" **[Link](http://ab-initio.mit.edu/book/)**
-2. Lecture slides **[Link](http://ab-initio.mit.edu/photons/tutorial/)**
+1. 书籍《Photonic Crystals: Molding the Flow of Light》 **[链接](http://ab-initio.mit.edu/book/)**
+2. 课程讲义 **[链接](http://ab-initio.mit.edu/photons/tutorial/)**
 
 <!-- The basic knowledge of photonic crystal is summarized on their group website. Reading books, checking lecture slides and demos are helpful. -->
 
 <!-- 光子晶体相关的基础知识我建议去查看MIT Joannopoulos Research Group的网站。网站上有免费提供的pdf版本的光子晶体书籍以及有相关课程的ppt，看书和ppt对于入门这个学科很重要，我建议前期可以多看看打好基础。在研究过程中也经常会有不太明白的也要去在书里找线索。 -->
 
-* **YouTube lectures**
+* **YouTube 课程**
 
-1. Circuit using photonic crystals (From NTT) **[Link](https://www.youtube.com/watch?v=to21DMDmR54&t=11s)**
-2. NanoHub-U channel: Nanophotonic modeling **[Link](https://www.youtube.com/watch?v=MajJX27I2BM&list=PLtkeUZItwHK7THwQcs3D48lfEAe-fDiBn&index=1)**
+1. 使用光子晶体的电路（来自 NTT） **[链接](https://www.youtube.com/watch?v=to21DMDmR54&t=11s)**
+2. NanoHub-U 频道：Nanophotonic modeling **[链接](https://www.youtube.com/watch?v=MajJX27I2BM&list=PLtkeUZItwHK7THwQcs3D48lfEAe-fDiBn&index=1)**
 
 <!-- NanoHub-U also has their own website,([Link](https://nanohub.org/)) There are some lectures and tools, I'm not familiar with this site so if you are interested, please check it. -->
 
@@ -65,11 +63,11 @@ The details of the basic knowledge will not be summarized. I strongly recommend 
 
 ***
 
-# Simulation Tools
-Popular simulation software based on my own experiences.           
-**Note: 仿真软件是用来验证研究想法的工具，学习仿真软件是学习工具的使用，不算是研究，不要本末倒置。**          
+# 仿真工具
+以下是我根据个人经验整理的常用仿真软件。           
+**注：仿真软件是用来验证研究想法的工具，学习仿真软件是学习工具的使用，不算是研究，不要本末倒置。**          
 
-### 1. Commercial Software
+### 1. 商业软件
 <!-- Simulation software is a tool to evaluation your design before farbrication and experiment. In research, your ideas/designs are most important, please don't put the cart before the horse. -->
 
 <!-- 在研究过程中，仿真只是用来验证我们的想法的工具，仿真固然很重要，但请注意研究中最重要的是我们的想法，设计，所以请注意仿真在研究中的位置，请不要舍本逐末。 -->
@@ -94,20 +92,20 @@ Popular simulation software based on my own experiences.
   2. License requirements:  (&hearts; &hearts;) Paid License required, student free license is not available.
   3. Ease of Learning:      (&hearts; &hearts; &hearts; &hearts;) Demos are provided. -->
 
-| Software    | [COMSOL Multiphysics](https://www.comsol.jp/) | [Ansys Lumerical](https://www.lumerical.com/) | [Synopsys Rsoft](https://www.synopsys.com/ja-jp/optical-solutions/rsoft-photonic-device-tools.html) |
+| 软件    | [COMSOL Multiphysics](https://www.comsol.jp/) | [Ansys Lumerical](https://www.lumerical.com/) | [Synopsys Rsoft](https://www.synopsys.com/ja-jp/optical-solutions/rsoft-photonic-device-tools.html) |
 | ----------- | ----------- | ----------- | ----------- |
-| Feature     | &hearts; &hearts; &hearts; &hearts; &hearts; | &hearts; &hearts; &hearts; &hearts; | &hearts; &hearts; &hearts; |
-| License     | Paid license | Paid license | Paid license |
-| Ease of Learning     | Examples available | Few Examples | Examples available |         
+| 特点     | &hearts; &hearts; &hearts; &hearts; &hearts; | &hearts; &hearts; &hearts; &hearts; | &hearts; &hearts; &hearts; |
+| 授权     | 付费授权 | 付费授权 | 付费授权 |
+| 学习难度     | 有示例 | 示例较少 | 有示例 |         
                     
 
-**Note:** If the license is available by yourself or in your lab, those software packages are better for their modeling interfaces. 
+**注意：** 如果你自己或实验室已有授权，这些软件包的建模界面会更好用。 
 
 ***
 
 <!-- If the license is not available and the high-performance simulation is also needed, I recommend you to try Opensource software. Unfortunately, the most commonly used Opensource software in this research field doesn't have a graphic, meanwhile, there are very few tutorials online. -->
 
-### 2. Open-source Software
+### 2. 开源软件
 
 <!-- I will recommend some of my familiar Opensource software below. -->
 
@@ -121,19 +119,19 @@ Popular simulation software based on my own experiences.
   2. License requirements:  (&hearts; &hearts; &hearts; &hearts; &hearts;) Opensource license.
   3. Ease of Learning:      ((&hearts; / &hearts; &hearts; &hearts; &hearts;) Difficult for beginners (&hearts;), but it has a Python interface(&hearts; &hearts; &hearts; &hearts;). -->
 
-| Software    | [MIT MEEP](https://github.com/NanoComp) | [Legume](https://github.com/fancompute) |
+| 软件    | [MIT MEEP](https://github.com/NanoComp) | [Legume](https://github.com/fancompute) |
 | ----------- | ----------- | ----------- |
-| Feature     | &hearts; &hearts; &hearts; &hearts; &hearts; | &hearts; &hearts; &hearts; |
-| License     | Open-source license | Open-source license |
-| Ease of Learning     | Examples available (Python interface) | Examples available (Python interface)|
+| 特点     | &hearts; &hearts; &hearts; &hearts; &hearts; | &hearts; &hearts; &hearts; |
+| 授权     | 开源许可 | 开源许可 |
+| 学习难度     | 有示例（Python 接口） | 有示例（Python 接口）|
 
-**Note:** Linux (Ubuntu) and WSL on Windows are recommended to avoid many small issues. 
+**注意：** 建议使用 Linux（Ubuntu）或在 Windows 上使用 WSL，以避免许多小问题。 
 
 ***
 
-### 3. Other Open-source Powerful Tools
+### 3. 其他强大的开源工具
 
- **[Software developed by fan group](https://github.com/fancompute)**        
+ **[Fan Group 开发的软件](https://github.com/fancompute)**        
  **[GDSFactory](https://github.com/gdsfactory/gdsfactory)**        
 
 
@@ -143,25 +141,25 @@ Popular simulation software based on my own experiences.
 
 <!-- Based on my experience using commercial software for several years, I can say that, sometimes, the Opensource software can do specific jobs more efficiently. -->
 
-# Recommended Knowledge (at minimum)
+# 推荐掌握的基础知识（至少）
 
 <!-- 取决于你的研究方向，入门过程仅仅了解光子晶体的相关知识也是不够的，一些和你的研究方向息息相关的知识也是必须要去尽力了解和掌握的。 -->
 <!-- At least, you need to get familiar to these fields. -->
 <!-- 以我的研究方向为例，我分享一下非常建议去学习一下的知识。 -->
 <!--1. Semiconductor and solid state physics many books and learning resources available, you can choose the resources you like by yourself  -->
 
-| Items      | Books |
+| 项目      | 书籍 |
 | ----------- | ----------- |
-| Semiconductor/solid state physics | Choose any one you like |
-| Photonics   | [Photonics: Optical Electronics in Modern Communications](https://global.oup.com/academic/product/photonics-9780195179460?cc=jp&lang=en&) |
-| Silicon photonics   | [Silicon Photonics Design: From Devices to Systems](https://www.cambridge.org/core/books/silicon-photonics-design/BF3CF13E8542BCE67FD2BBC7104ECEAB) |
+| 半导体 / 固体物理 | 任选一本即可 |
+| 光子学   | [Photonics: Optical Electronics in Modern Communications](https://global.oup.com/academic/product/photonics-9780195179460?cc=jp&lang=en&) |
+| 硅光子学   | [Silicon Photonics Design: From Devices to Systems](https://www.cambridge.org/core/books/silicon-photonics-design/BF3CF13E8542BCE67FD2BBC7104ECEAB) |
 
 
-# Ending
+# 结语
 
 <!-- Compare with other optical device simulations, the simulation of photonic crystal is 'HEAVY LOAD' because nanostructures require a high-quality mesh/resolution.  -->
 
-Evaluating photonic crystals is a kind of task full of challenges.
+光子晶体的评估是一项充满挑战的任务。
 
-**I hope you enjoy your research and take care.**
+**希望你在科研中找到乐趣，保重。**
 

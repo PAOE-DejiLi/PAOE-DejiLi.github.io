@@ -3,66 +3,49 @@ lang: zh
 alt_url: /
 layout: archive
 permalink: /zh/
-title: "Welcome to Deji Li's Web"
+title: "欢迎访问李德佶的网站"
 # excerpt: "“The science of today is the technology of tomorrow.” – Edward Teller"
 header:
   overlay_image: https://paoe-dejili.github.io/assets/images/laura-ockel-qOx9KsvpqcM-unsplash.jpg
-  caption: "Photo credit: [**UnsplashのLaura Ockelが撮影した写真**](https://unsplash.com/ja/%E5%86%99%E7%9C%9F/qOx9KsvpqcM)"
+  caption: "图片来源：[**Unsplash 的 Laura Ockel 摄影作品**](https://unsplash.com/ja/%E5%86%99%E7%9C%9F/qOx9KsvpqcM)"
 author_profile: true
 ---
-（中文）
 
-About me
+关于我
 ======
-I am currently a doctoral student at the Opto-electronic Integrated Systems Lab, Waseda University, Japan. I am working on designing and evaluating slow-light waveguides (e.g., photonic crystal defect waveguides) and ultra-compact, high-performance silicon-based photonic devices.
+我目前是日本早稻田大学光电子集成系统实验室的博士研究生，主要研究慢光波导（例如光子晶体缺陷波导）以及超紧凑、高性能硅基光子器件的设计与评估。
 
-Prior to being a doctoral student, I received my Master's degree in the same lab at Waseda University (2019-2021) and my undergraduate degree from Sichuan University (2016-2020), majoring in Electronic and Information Engineering (EIE).
+在攻读博士之前，我在早稻田大学同一实验室获得硕士学位（2019–2021），并在四川大学获得电子信息工程专业学士学位（2016–2020）。
 
 ***
 
-About this website
+关于本站
 ======
-<!-- Photonics and Optoelectronics are very attractive research topics, which consist of research in optical communications, integrated photonics, laser systems, nanophotonics, etc. Among them, I am specifically interested in photonic crystals in nanophotonics research.
+在本网站中，我将分享使用 COMSOL Multiphysics 和 MIT MEEP 软件包分析光子纳米结构的经验。在「博客」中，我会总结一些教程。希望这个网站能对需要帮助的科研人员有所帮助。
 
-Photonic crystals are kinds of periodic dielectric structures, which has already shown a novel way to “Control the Light” which is different from conventional optics. Photonic crystal waveguide is a key device in photonic crystal research that has an interesting phenomenon of guided light called “slow light” which has great potential in the study of light-matter interactions. Meanwhile, in the past few years, inspired by the topological insulator, topological photonics has attracted much attention, research has shown the robust transmission of guided light in topological photonic waveguides which are immune to disorder and defects. -->
-
-On this website I will share my experience in analyzing photonic nanostructures using COMSOL Multiphysics and the MIT MEEP package. In "Blog Posts", some tutorials will be summarized. I hope this website can help those who need help in their research.
-
-<!-- the nanophotonics area.  -->
-
-<!-- Meanwhile, I will also share some personal reviews of interesting papers in the optoelectronics research field.  -->
-
-**ENJOY YOUR JOURNEY IN PHYSICS AND PHOTONICS**
+**享受物理与光子学之旅**
 
 ***
 
-Anything new:
+最新动态
 ======
-* [>> [Blog] **Meep installation on Ubuntu (WSL on Windows + VS Code)** <<](https://paoe-dejili.github.io/posts/2024/04/Introduction-3/)
-<!-- * [>> [Blog] **Papers of great help to numerical analysis** <<](https://paoe-dejili.github.io/posts/2023/10/Introduction-3/) -->
-<!-- * [>> [Research Record] A talk is given on XXX conference <<](https://paoe-dejili.github.io//posts/xxxxx) -->
+* [>> [博客] **在 Ubuntu 上安装 Meep（Windows WSL + VS Code）** <<](https://paoe-dejili.github.io/zh/posts/2024/04/Introduction-3/)
 
 ***
 
-Useful links
+常用链接
 ======
-* Evaluation Tools and Examples:
+* 仿真工具与示例：
   * [COMSOL Multiphysics](https://www.comsol.jp/models)
   * [MIT Meep](https://github.com/NanoComp)
   * [Ansys Lumerical](https://optics.ansys.com/hc/en-us#kb-anchor)
-  * [Useful software from Fan Group (Stanford Univ.)](https://web.stanford.edu/group/fan/)
+  * [斯坦福大学 Fan Group 的实用软件](https://web.stanford.edu/group/fan/)
   * [GDSFactory](https://gdsfactory.github.io/gdsfactory/)
-* Academic Search Engines:
+* 学术搜索引擎：
   * [IEEE Xplore](https://ieeexplore.ieee.org/Xplore/home.jsp)
   * [Optica](https://www.optica.org/en-us/publications/)
   * [Nature Photonics](https://www.nature.com/nphoton/)
   * [Google Scholar](https://scholar.google.com/)
-* University Websites:
-  * [Waseda University](https://www.waseda.jp/top/)
-  * [Sichuan University](https://www.scu.edu.cn/)
-
-
-
-
-
-
+* 大学网站：
+  * [早稻田大学](https://www.waseda.jp/top/)
+  * [四川大学](https://www.scu.edu.cn/)

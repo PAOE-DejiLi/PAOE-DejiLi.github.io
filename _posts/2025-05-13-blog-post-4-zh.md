@@ -1,14 +1,14 @@
 ---
 lang: zh
 alt_url: /posts/2024/05/Introduction-4/
-title: 'Your first photonic crystal simulation on MEEP'
+title: '你的第一个 MEEP 光子晶体仿真'
 excerpt: ""
 date: 2024-05-13
 permalink: /zh/posts/2024/05/Introduction-4/
 
 header:
   overlay_image: https://paoe-dejili.github.io/assets/images/Blog_images2.jpg
-  caption: "Photo credit: [**UnsplashのNASAが撮影した写真**](https://unsplash.com/ja/%E5%86%99%E7%9C%9F/Q1p7bh3SHj8)"   
+  caption: "图片来源：[**Unsplash 的 NASA 摄影作品**](https://unsplash.com/ja/%E5%86%99%E7%9C%9F/Q1p7bh3SHj8)"   
 tags:
   - Simulation 
   - Tutorial 
@@ -22,12 +22,10 @@ share: true
 related: false 
 classes: wide 
 ---
-（中文）
-
-Foreword
+前言
 =====
 
-TBA
+待补充
 
 <!-- As for the installation of the Meep on both ubuntu and windows subsystem (WSL), please check the chinese blog [Meep教程（1）](https://zhuanlan.zhihu.com/p/162148062). VERY HELPFUL. As for the installation of the Meep on both ubuntu and windows subsystem (WSL), please check the chinese blog [Meep教程（1）](https://zhuanlan.zhihu.com/p/162148062). VERY HELPFUL. As for the installation of the Meep on both ubuntu and windows subsystem (WSL), please check the chinese blog [Meep教程（1）](https://zhuanlan.zhihu.com/p/162148062). VERY HELPFUL.  -->
 
