@@ -10,4 +10,46 @@
   <a href="https://www.facebook.com/sharer/sharer.php?u={{ base_path }}{{ page.url }}" class="btn btn--facebook" title="{{ site.data.ui-text[site.locale].share_on_label | default: 'Share on' }} Facebook"><i class="fab fa-facebook" aria-hidden="true"></i><span> Facebook</span></a>
 
   <a href="https://www.linkedin.com/shareArticle?mini=true&url={{ base_path }}{{ page.url }}" class="btn btn--linkedin" title="{{ site.data.ui-text[site.locale].share_on_label | default: 'Share on' }} LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span></a>
+
+  <button type="button" class="btn btn--wechat js-wechat-share" title="{% if page.lang == 'zh' %}分享到微信{% else %}Share on WeChat{% endif %}"><i class="fab fa-weixin" aria-hidden="true"></i><span>{% if page.lang == 'zh' %} 微信{% else %} WeChat{% endif %}</span></button>
+
+  <dialog class="wechat-share-dialog" id="wechat-share-dialog" aria-labelledby="wechat-share-dialog-title">
+    <button type="button" class="wechat-share-dialog__close" aria-label="{% if page.lang == 'zh' %}关闭{% else %}Close{% endif %}">&times;</button>
+    <h3 class="wechat-share-dialog__title" id="wechat-share-dialog-title">{% if page.lang == 'zh' %}分享到微信{% else %}Share on WeChat{% endif %}</h3>
+    <div class="wechat-share-dialog__qr" id="wechat-share-dialog-qr"></div>
+    <p class="wechat-share-dialog__hint">{% if page.lang == 'zh' %}打开微信“扫一扫”，扫描二维码打开此页，然后点右上角“···”分享给朋友。{% else %}Scan the QR code with WeChat to open this page, then use the “···” menu to share it.{% endif %}</p>
+  </dialog>
+
+  <script src="{{ base_path }}/assets/js/qrcode-generator.js"></script>
+  <script>
+  (function () {
+    var trigger = document.querySelector('.js-wechat-share');
+    var dialog = document.getElementById('wechat-share-dialog');
+    if (!trigger || !dialog || typeof qrcode !== 'function') return;
+    var qrBox = document.getElementById('wechat-share-dialog-qr');
+    trigger.addEventListener('click', function () {
+      if (!qrBox.firstChild) {
+        var qr = qrcode(0, 'M');
+        qr.addData(window.location.href.split('#')[0]);
+        qr.make();
+        qrBox.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
+        var svg = qrBox.querySelector('svg');
+        if (svg) {
+          svg.setAttribute('role', 'img');
+          svg.setAttribute('aria-label', 'WeChat QR code');
+        }
+      }
+      if (typeof dialog.showModal === 'function') {
+        dialog.showModal();
+      } else {
+        dialog.setAttribute('open', '');
+      }
+    });
+    var close = dialog.querySelector('.wechat-share-dialog__close');
+    if (close) close.addEventListener('click', function () { dialog.close(); });
+    dialog.addEventListener('click', function (event) {
+      if (event.target === dialog) dialog.close();
+    });
+  })();
+  </script>
 </section>
