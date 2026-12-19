@@ -1,4 +1,6 @@
 ---
+lang: en
+alt_url: /zh/cv/
 layout: archive
 title: "CV"
 permalink: /cv/

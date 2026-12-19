@@ -21,6 +21,16 @@ main:
   # - title: "Guide"
   #   url: /markdown/
 
+main_zh:
+  - title: "Publications"
+    url: /zh/publications/
+
+  - title: "Blog Posts"
+    url: /zh/year-archive/
+
+  - title: "CV"
+    url: /zh/cv/
+
 Tools_Links:
   - title: "Software"
     children:

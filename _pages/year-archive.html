@@ -1,4 +1,6 @@
 ---
+lang: en
+alt_url: /zh/year-archive/
 layout: archive
 permalink: /year-archive/
 title: "Blog posts"
@@ -13,8 +15,10 @@ header:
 ---
 
 {% include base_path %}
+{% assign page_lang = page.lang | default: "en" %}
+{% assign posts_in_lang = site.posts | where: "lang", page_lang %}
 {% capture written_year %}'None'{% endcapture %}
-{% for post in site.posts %}
+{% for post in posts_in_lang %}
   {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
   {% if year != written_year %}
     <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>

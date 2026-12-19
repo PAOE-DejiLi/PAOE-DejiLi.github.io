@@ -3,6 +3,15 @@
 <meta charset="utf-8">
 
 {% include seo.html %}
+{% if page.alt_url %}
+{% if page.lang == 'zh' %}
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.alt_url }}">
+<link rel="alternate" hreflang="zh-CN" href="{{ site.url }}{{ page.url }}">
+{% else %}
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="zh-CN" href="{{ site.url }}{{ page.alt_url }}">
+{% endif %}
+{% endif %}
 
 <link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
 

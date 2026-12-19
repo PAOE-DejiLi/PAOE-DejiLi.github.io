@@ -1,4 +1,6 @@
 ---
+lang: en
+alt_url: /zh/sitemap/
 layout: archive
 title: "Sitemap"
 permalink: /sitemap/
@@ -6,16 +8,19 @@ author_profile: true
 ---
 
 {% include base_path %}
+{% assign page_lang = page.lang | default: "en" %}
+{% assign pages_in_lang = site.pages | where: "lang", page_lang %}
+{% assign posts_in_lang = site.posts | where: "lang", page_lang %}
 
 A list of all the posts and pages found on the site. For you robots out there is an [XML version]({{ base_path }}/sitemap.xml) available for digesting as well.
 
 <h2>Pages</h2>
-{% for post in site.pages %}
+{% for post in pages_in_lang %}
   {% include archive-single.html %}
 {% endfor %}
 
 <h2>Posts</h2>
-{% for post in site.posts %}
+{% for post in posts_in_lang %}
   {% include archive-single.html %}
 {% endfor %}
 

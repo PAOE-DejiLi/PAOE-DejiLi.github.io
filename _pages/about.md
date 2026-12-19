@@ -1,4 +1,6 @@
 ---
+lang: en
+alt_url: /zh/
 layout: archive
 permalink: /
 title: "Welcome to Deji Li's Web"

@@ -1,0 +1,22 @@
+---
+lang: zh
+alt_url: /tags/
+layout: archive
+permalink: /zh/tags/
+title: "Posts by Tags"
+author_profile: true
+---
+（中文）
+
+{% include base_path %}
+{% assign page_lang = page.lang | default: "en" %}
+{% assign posts_in_lang = site.posts | where: "lang", page_lang %}
+{% include group-by-array collection=posts_in_lang field="tags" %}
+
+{% for tag in group_names %}
+  {% assign posts = group_items[forloop.index0] %}
+  <h2 id="{{ tag | slugify }}" class="archive__subtitle">{{ tag }}</h2>
+  {% for post in posts %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endfor %}

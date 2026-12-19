@@ -1,4 +1,6 @@
 ---
+lang: en
+alt_url: /zh/publications/
 layout: archive
 title: "Publications"
 permalink: /publications/
