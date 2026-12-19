@@ -11,6 +11,36 @@
     var next = gallery.querySelector('.moment__nav--next');
     var dots = Array.prototype.slice.call(gallery.querySelectorAll('.moment__dot'));
     var counter = gallery.querySelector('.moment__counter-current');
+    var sizes = '(max-width: 37.5em) 90vw, (max-width: 925px) 55vw, 600px';
+
+    // Only the first photo is in the HTML at load time. When the visitor moves
+    // to another slide, build its <picture> so the browser can fetch it.
+    function loadSlide(slide) {
+      if (!slide || slide.querySelector('picture')) return;
+
+      var base = slide.getAttribute('data-image-base');
+      if (!base) return;
+
+      var picture = document.createElement('picture');
+      var source = document.createElement('source');
+      source.type = 'image/webp';
+      source.srcset = base + '-800.webp 800w, ' + base + '-1600.webp 1600w';
+      source.sizes = sizes;
+
+      var img = document.createElement('img');
+      img.src = base + '-1600.jpg';
+      img.srcset = base + '-800.jpg 800w, ' + base + '-1600.jpg 1600w';
+      img.sizes = sizes;
+      img.width = 1600;
+      img.height = 1200;
+      img.alt = slide.getAttribute('data-image-alt') || '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+
+      picture.appendChild(source);
+      picture.appendChild(img);
+      slide.appendChild(picture);
+    }
 
     function show(index) {
       current = (index + slides.length) % slides.length;
@@ -26,6 +56,8 @@
         dot.classList.toggle('is-active', isActive);
         dot.setAttribute('aria-current', isActive ? 'true' : 'false');
       });
+
+      loadSlide(slides[current]);
 
       if (counter) counter.textContent = String(current + 1);
     }
