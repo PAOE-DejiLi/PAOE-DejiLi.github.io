@@ -126,6 +126,13 @@ Zihan Yang, **Deji Li**, and Kiyoto Takahata
 Talks
 ======
 **Deji Li**, and Kiyoto Takahata          
+***Numerical study of a silicon-based Mach–Zehnder interferometer optical switch employing an ultracompact kagome lattice-based slow-light phase shifter***          
+The 20th International Collaboration Symposium on Information, Production and Systems (ISIPS 2026)          
+***<font color="red">Session Best Presentation Award</font>***          
+
+***
+
+**Deji Li**, and Kiyoto Takahata          
 ***Ultra-compact and High-efficiency Silicon Photonic Devices Utilizing Photonic Crystal Slow-light Phase Shifter***          
 The 18th International Collaboration Symposium on Information, Production and Systems (ISIPS 2024)          
 
@@ -140,7 +147,7 @@ The 17th International Collaboration Symposium on Information, Production and Sy
 **Deji Li**, and Kiyoto Takahata          
 ***Design of a silicon photonic crystal slow-light waveguide with a wide low-dispersion bandwidth***          
 The 16th International Collaboration Symposium on Information, Production and Systems (ISIPS 2022)  
-***Best presentation award***
+***<font color="red">Best presentation award</font>***
 
 ***
 
@@ -162,7 +169,7 @@ Poster
 **Deji Li**, Takaaki Kakitsuka, and Kiyoto Takahata   
 ***Ultra-Compact and High-Efficiency Silicon Photonic Devices Utilizing Photonic Crystal Slow-Light Phase Shifter***          
 2026 Spring GlobalNet Workshop in Fukuoka (GNW 2026)  
-***The most outstanding presentation award***
+***<font color="red">The most outstanding presentation award</font>***
 
 
 <!-- Technical Proficiencies
