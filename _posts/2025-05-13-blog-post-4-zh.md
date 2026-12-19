@@ -1,7 +1,7 @@
 ---
 lang: zh
 alt_url: /posts/2024/05/Introduction-4/
-title: '你的第一个 MEEP 光子晶体仿真'
+title: '第一个 MEEP 光子晶体仿真'
 excerpt: ""
 date: 2024-05-13
 permalink: /zh/posts/2024/05/Introduction-4/
