@@ -2,7 +2,7 @@
 lang: zh
 alt_url: /posts/2023/08/Introduction-2/
 title: "推荐阅读的论文清单"
-excerpt: "持续更新中"  
+excerpt: ""
 date: 2023-08-16
 permalink: /zh/posts/2023/08/Introduction-2/
 
@@ -23,8 +23,6 @@ share: true
 related: false 
 classes: wide 
 ---
-# -> 持续更新中 <-
-**各取所需，持续更新中**
 
 ***
 
