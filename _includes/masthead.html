@@ -28,7 +28,7 @@
       </nav>
       {% if page.alt_url %}
         <a class="masthead__lang-switch" href="{{ base_path }}{{ page.alt_url }}" aria-label="{% if nav_lang == 'zh' %}Switch to English{% else %}切换到中文{% endif %}">
-          <span class="{% unless nav_lang == 'zh' %}is-active{% endunless %}">EN</span><span class="masthead__lang-sep">/</span><span class="{% if nav_lang == 'zh' %}is-active{% endif %}">中文</span>
+          <span class="masthead__lang-option{% unless nav_lang == 'zh' %} is-active{% endunless %}">EN</span><span class="masthead__lang-sep" aria-hidden="true">/</span><span class="masthead__lang-option{% if nav_lang == 'zh' %} is-active{% endif %}">中文</span>
         </a>
       {% endif %}
     </div>
