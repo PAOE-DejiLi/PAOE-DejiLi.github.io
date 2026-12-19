@@ -60,9 +60,9 @@ Tools_Links_zh:
         url: https://www.synopsys.com/ja-jp/optical-solutions/rsoft-photonic-device-tools.html
       - title: "MIT MEEP"
         url: https://github.com/NanoComp
-  - title: "研究组"
+  - title: "Groups"
     children:
-      - title: "MIT Joannopoulos 研究组"
+      - title: "Joannopoulos Group at MIT"
         url: http://ab-initio.mit.edu/about.html
-      - title: "斯坦福大学 Fan Group"
+      - title: "Fan Group at Stanford Univ."
         url: https://web.stanford.edu/group/fan/
