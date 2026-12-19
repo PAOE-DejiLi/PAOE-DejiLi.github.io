@@ -1,0 +1,87 @@
+{% include base_path %}
+{% assign page_lang = page.lang | default: "en" %}
+{% assign sidebar_posts = site.posts | where: "lang", page_lang %}
+
+{% if page_lang == "zh" %}
+  {% assign lbl_announcement = "公告" %}
+  {% assign lbl_recent = "最近文章" %}
+  {% assign lbl_tags = "标签云" %}
+  {% assign lbl_info = "站点信息" %}
+  {% assign lbl_articles = "文章" %}
+  {% assign lbl_tagcount = "标签" %}
+  {% assign lbl_days = "天" %}
+  {% assign tag_page = "/zh/tags/" %}
+  {% assign announcement = site.data.sidebar_right.announcement.zh %}
+{% else %}
+  {% assign lbl_announcement = "Announcement" %}
+  {% assign lbl_recent = "Recent Posts" %}
+  {% assign lbl_tags = "Tags" %}
+  {% assign lbl_info = "Info" %}
+  {% assign lbl_articles = "Articles" %}
+  {% assign lbl_tagcount = "Tags" %}
+  {% assign lbl_days = "Days" %}
+  {% assign tag_page = "/tags/" %}
+  {% assign announcement = site.data.sidebar_right.announcement.en %}
+{% endif %}
+
+{% assign tag_names = "" | split: "," %}
+{% for post in sidebar_posts %}
+  {% for tag in post.tags %}
+    {% unless tag_names contains tag %}
+      {% assign tag_names = tag_names | push: tag %}
+    {% endunless %}
+  {% endfor %}
+{% endfor %}
+{% assign tag_names = tag_names | sort %}
+
+{% assign first_post = sidebar_posts | last %}
+{% assign running_days = 0 %}
+{% if first_post %}
+  {% assign start_ts = first_post.date | date: "%s" | plus: 0 %}
+  {% assign now_ts = site.time | date: "%s" | plus: 0 %}
+  {% assign running_days = now_ts | minus: start_ts | divided_by: 86400 %}
+{% endif %}
+
+<aside class="sidebar-right" aria-label="Sidebar">
+  <section class="sidebar-right__card">
+    <h2 class="sidebar-right__title"><i class="fas fa-bullhorn" aria-hidden="true"></i><span>{{ lbl_announcement }}</span></h2>
+    <p class="sidebar-right__text">{{ announcement }}</p>
+  </section>
+
+  <section class="sidebar-right__card">
+    <h2 class="sidebar-right__title"><i class="fas fa-history" aria-hidden="true"></i><span>{{ lbl_recent }}</span></h2>
+    <ul class="sidebar-right__posts">
+      {% for post in sidebar_posts limit: 4 %}
+      <li>
+        <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="sidebar-right__card">
+    <h2 class="sidebar-right__title"><i class="fas fa-tags" aria-hidden="true"></i><span>{{ lbl_tags }}</span></h2>
+    <div class="sidebar-right__tags">
+      {% for tag in tag_names %}
+        {% assign tag_count = 0 %}
+        {% for post in sidebar_posts %}
+          {% if post.tags contains tag %}
+            {% assign tag_count = tag_count | plus: 1 %}
+          {% endif %}
+        {% endfor %}
+        {% assign tag_font = tag_count | times: 0.12 | plus: 0.82 %}
+        <a class="sidebar-right__tag" href="{{ base_path }}{{ tag_page }}#{{ tag | slugify }}" style="font-size: {{ tag_font | round: 2 }}em;">{{ tag }}</a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="sidebar-right__card">
+    <h2 class="sidebar-right__title"><i class="fas fa-info-circle" aria-hidden="true"></i><span>{{ lbl_info }}</span></h2>
+    <dl class="sidebar-right__stats">
+      <div><dt>{{ lbl_articles }}</dt><dd>{{ sidebar_posts.size }}</dd></div>
+      <div><dt>{{ lbl_tagcount }}</dt><dd>{{ tag_names.size }}</dd></div>
+      <div><dt>{{ lbl_days }}</dt><dd>{{ running_days }}</dd></div>
+    </dl>
+  </section>
+</aside>

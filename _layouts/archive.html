@@ -12,7 +12,7 @@ layout: default
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main">
+<div id="main" role="main" class="has-right-sidebar{% if page.author_profile or layout.author_profile or page.sidebar %} has-left-sidebar{% endif %}">
   {% include sidebar.html %}
 
   <div class="archive">
@@ -21,4 +21,5 @@ layout: default
     {% endunless %}
     {{ content }}
   </div>
+  {% include sidebar-right.html %}
 </div>

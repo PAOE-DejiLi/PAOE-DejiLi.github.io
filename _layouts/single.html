@@ -14,7 +14,7 @@ layout: default
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main">
+<div id="main" role="main" class="has-right-sidebar{% if page.author_profile or layout.author_profile or page.sidebar %} has-left-sidebar{% endif %}">
   {% include sidebar.html %}
 
   <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
@@ -86,4 +86,5 @@ layout: default
       </div>
     </div>
   {% endif %}
+  {% include sidebar-right.html %}
 </div>
