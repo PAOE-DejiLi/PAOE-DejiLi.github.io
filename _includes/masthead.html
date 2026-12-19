@@ -23,12 +23,14 @@
             {% endif %}
             <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
           {% endfor %}
-          {% if page.alt_url %}
-            <li class="masthead__menu-item masthead__menu-item--lang"><a href="{{ base_path }}{{ page.alt_url }}">{% if nav_lang == "zh" %}English{% else %}中文{% endif %}</a></li>
-          {% endif %}
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      {% if page.alt_url %}
+        <a class="masthead__lang-switch" href="{{ base_path }}{{ page.alt_url }}" aria-label="{% if nav_lang == 'zh' %}Switch to English{% else %}切换到中文{% endif %}">
+          <span class="{% unless nav_lang == 'zh' %}is-active{% endunless %}">EN</span><span class="masthead__lang-sep">/</span><span class="{% if nav_lang == 'zh' %}is-active{% endif %}">中文</span>
+        </a>
+      {% endif %}
     </div>
   </div>
 </div>

@@ -32,6 +32,13 @@
 }
 
 .masthead__menu {
+  display: flex;
+  align-items: center;
+
+  > .greedy-nav {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
 
   ul {
     margin: 0;
@@ -39,6 +46,34 @@
     clear: both;
     list-style-type: none;
   }
+}
+
+.masthead__lang-switch {
+  flex: 0 0 auto;
+  display: inline-block;
+  margin-left: 0.75em;
+  padding: 0.4em 0.6em;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  color: $masthead-link-color;
+  font-size: $type-size-7;
+  line-height: 1;
+  white-space: nowrap;
+
+  &:hover,
+  &:focus {
+    color: $masthead-link-color-hover;
+    border-color: $masthead-link-color-hover;
+    text-decoration: none;
+  }
+
+  .is-active {
+    font-weight: 700;
+  }
+}
+
+.masthead__lang-sep {
+  margin: 0 0.2em;
 }
 
 .masthead__menu-item {
