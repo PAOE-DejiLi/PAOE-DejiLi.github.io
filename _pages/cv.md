@@ -16,7 +16,7 @@ Education
 ======
 * B.Eng in Electronic Information Engineering, Sichuan University, China, 2016.9 - 2020.7
 * M.Eng in Information, Production and Systems Engineering, Waseda University, Japan, 2019.9 - 2021.9
-* D.Eng in Information, Production and Systems Engineering, Waseda University, Japan, 2021.9 - 2026.10
+* D.Eng in Information, Production and Systems Engineering, Waseda University, Japan, 2021.9 - 2027.3
 
 ***
 
