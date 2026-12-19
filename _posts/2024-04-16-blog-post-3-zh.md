@@ -26,6 +26,7 @@ sidebar:
     image: MEEP.png
     image_alt: "image"
     text: "Image from MEEP Wiki"
+toc: true
 ---
 （中文）
 

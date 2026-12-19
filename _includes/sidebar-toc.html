@@ -1,0 +1,90 @@
+<nav class="sidebar-toc" aria-label="{% if page.lang == 'zh' %}目录{% else %}Table of contents{% endif %}">
+  <h4 class="sidebar-toc__title"><i class="fas fa-list-ul" aria-hidden="true"></i><span>{% if page.lang == 'zh' %}目录{% else %}Contents{% endif %}</span></h4>
+  <ul class="sidebar-toc__list" id="sidebar-toc-list"></ul>
+</nav>
+
+<script>
+(function () {
+  document.addEventListener('DOMContentLoaded', function () {
+    var content = document.querySelector('.page__content');
+    var list = document.getElementById('sidebar-toc-list');
+    if (!content || !list) return;
+
+    var headings = Array.prototype.slice.call(content.querySelectorAll('h1, h2, h3'));
+    if (!headings.length) {
+      var nav = list.closest('.sidebar-toc');
+      if (nav) nav.style.display = 'none';
+      return;
+    }
+
+    var links = [];
+    headings.forEach(function (heading) {
+      var id = heading.id;
+      if (!id) {
+        id = heading.textContent.trim().toLowerCase().replace(/[^\w\u4e00-\u9fff-]+/g, '-').replace(/^-+|-+$/g, '');
+        heading.id = id;
+      }
+      var item = document.createElement('li');
+      item.className = 'sidebar-toc__item sidebar-toc__item--h' + heading.tagName.charAt(1);
+      var link = document.createElement('a');
+      link.className = 'sidebar-toc__link';
+      link.href = '#' + id;
+      link.textContent = heading.textContent;
+      item.appendChild(link);
+      list.appendChild(item);
+      links.push(link);
+    });
+
+    var active = null;
+    function setActive(link) {
+      if (link === active) return;
+      if (active) {
+        active.classList.remove('is-active');
+        active.removeAttribute('aria-current');
+      }
+      active = link;
+      if (active) {
+        active.classList.add('is-active');
+        active.setAttribute('aria-current', 'location');
+      }
+      if (active && list.scrollHeight > list.clientHeight) {
+        var listRect = list.getBoundingClientRect();
+        var linkRect = active.getBoundingClientRect();
+        var target = list.scrollTop + (linkRect.top - listRect.top) - (list.clientHeight - linkRect.height) / 2;
+        list.scrollTop = Math.max(0, target);
+      }
+    }
+
+    function update() {
+      var pos = window.pageYOffset + 120;
+      var current = null;
+      for (var i = 0; i < headings.length; i++) {
+        var top = headings[i].getBoundingClientRect().top + window.pageYOffset;
+        if (top <= pos) {
+          current = links[i];
+        } else {
+          break;
+        }
+      }
+      if (!current) current = links[0];
+      if ((window.innerHeight + window.pageYOffset) >= document.documentElement.scrollHeight - 2) {
+        current = links[links.length - 1];
+      }
+      setActive(current);
+    }
+
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (!ticking) {
+        window.requestAnimationFrame(function () {
+          update();
+          ticking = false;
+        });
+        ticking = true;
+      }
+    }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+})();
+</script>
