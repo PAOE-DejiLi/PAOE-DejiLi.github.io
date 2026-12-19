@@ -1,0 +1,74 @@
+{% include base_path %}
+
+{% if page.lang == "zh" %}
+  {% assign lbl_prev = "上一张照片" %}
+  {% assign lbl_next = "下一张照片" %}
+  {% assign lbl_photo = "照片" %}
+  {% assign lbl_my_note = "我的留言" %}
+  {% assign lbl_empty = "还没有记录。" %}
+{% else %}
+  {% assign lbl_prev = "Previous photo" %}
+  {% assign lbl_next = "Next photo" %}
+  {% assign lbl_photo = "Photo" %}
+  {% assign lbl_my_note = "My note" %}
+  {% assign lbl_empty = "No moments yet." %}
+{% endif %}
+
+{% assign moments_sorted = site.moments | sort: "date" | reverse %}
+
+<div class="moments">
+  {% if moments_sorted.size == 0 %}
+    <p class="moments__empty">{{ lbl_empty }}</p>
+  {% endif %}
+
+  {% for moment in moments_sorted %}
+    {% assign mid = moment.moment_id | default: moment.slug %}
+    {% assign moment_time = moment.time %}
+    {% if moment_time == nil or moment_time == "" %}
+      {% assign moment_time = moment.date | date: "%H:%M" %}
+    {% endif %}
+    <article class="moment" id="moment-{{ mid }}">
+      <div class="moment__card">
+        <div class="moment__gallery">
+          <div class="moment__slides">
+            {% for image in moment.images %}
+              <figure class="moment__slide{% if forloop.first %} is-active{% endif %}">
+                <img src="{% if image contains '://' %}{{ image }}{% else %}{{ base_path }}{{ image }}{% endif %}"
+                     alt="{% if page.lang == 'zh' %}{{ moment.alt_zh | default: '记录照片' }}{% else %}{{ moment.alt_en | default: 'Moment photo' }}{% endif %}"
+                     loading="lazy">
+              </figure>
+            {% endfor %}
+          </div>
+
+          {% if moment.images.size > 1 %}
+            <button type="button" class="moment__nav moment__nav--prev" aria-label="{{ lbl_prev }}">‹</button>
+            <button type="button" class="moment__nav moment__nav--next" aria-label="{{ lbl_next }}">›</button>
+            <div class="moment__dots">
+              {% for image in moment.images %}
+                <button type="button" class="moment__dot{% if forloop.first %} is-active{% endif %}"
+                        data-index="{{ forloop.index0 }}"
+                        aria-label="{{ lbl_photo }} {{ forloop.index }}"></button>
+              {% endfor %}
+            </div>
+            <span class="moment__counter" aria-live="polite"><span class="moment__counter-current">1</span> / {{ moment.images.size }}</span>
+          {% endif %}
+        </div>
+
+        <div class="moment__content">
+          <div class="moment__content-head">
+            <span class="moment__heading">{{ lbl_my_note }}</span>
+            <time class="moment__when" datetime="{{ moment.date | date: "%Y-%m-%d" }}T{{ moment_time }}">{{ moment.date | date: "%Y-%m-%d" }} {{ moment_time }}</time>
+          </div>
+          <div class="moment__note" lang="zh-CN">
+            <span class="moment__lang">中文</span>
+            {{ moment.text_zh | markdownify }}
+          </div>
+          <div class="moment__note" lang="en">
+            <span class="moment__lang">EN</span>
+            {{ moment.text_en | markdownify }}
+          </div>
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+</div>

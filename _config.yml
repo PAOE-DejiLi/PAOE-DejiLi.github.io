@@ -203,6 +203,12 @@ kramdown:
   enable_coderay: false
 
 
+# Collections
+collections:
+  moments:
+    output: false
+
+
 # Defaults
 defaults:
   # _posts
