@@ -222,6 +222,28 @@ body {
   color: $text-color;
 }
 
+.sidebar-right__views {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.45em;
+  margin: 0.55em 0 0;
+  padding-top: 0.55em;
+  border-top: 1px solid rgba(122, 130, 136, 0.16);
+  color: mix(#fff, $gray, 30%);
+  font-size: 0.78em;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.sidebar-right__views strong {
+  color: $text-color;
+  font-size: 1.65em;
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
 /* ==========================================================================
    POST TABLE OF CONTENTS (scroll-spy) + SMALL ADJUSTMENTS
    ========================================================================== */

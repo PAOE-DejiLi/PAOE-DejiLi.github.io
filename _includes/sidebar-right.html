@@ -10,6 +10,7 @@
   {% assign lbl_articles = "文章" %}
   {% assign lbl_tagcount = "标签" %}
   {% assign lbl_days = "天" %}
+  {% assign lbl_views = "浏览次数" %}
   {% assign tag_page = "/zh/tags/" %}
   {% assign announcement = site.data.sidebar_right.announcement.zh %}
 {% else %}
@@ -20,6 +21,7 @@
   {% assign lbl_articles = "Articles" %}
   {% assign lbl_tagcount = "Tags" %}
   {% assign lbl_days = "Days" %}
+  {% assign lbl_views = "Page views" %}
   {% assign tag_page = "/tags/" %}
   {% assign announcement = site.data.sidebar_right.announcement.en %}
 {% endif %}
@@ -83,5 +85,11 @@
       <div><dt>{{ lbl_tagcount }}</dt><dd>{{ tag_names.size }}</dd></div>
       <div><dt>{{ lbl_days }}</dt><dd>{{ running_days }}</dd></div>
     </dl>
+    <p class="sidebar-right__views">
+      <span>{{ lbl_views }}</span>
+      <strong><span id="busuanzi_value_site_pv">—</span></strong>
+    </p>
   </section>
 </aside>
+
+<script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
