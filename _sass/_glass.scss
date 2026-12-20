@@ -224,9 +224,10 @@ body {
 
 .sidebar-right__views {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: center;
-  gap: 0.45em;
+  gap: 0.35em 0.9em;
   margin: 0.55em 0 0;
   padding-top: 0.55em;
   border-top: 1px solid rgba(122, 130, 136, 0.16);
@@ -234,6 +235,13 @@ body {
   font-size: 0.78em;
   letter-spacing: 0.02em;
   text-align: center;
+}
+
+.sidebar-right__views-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3em;
+  white-space: nowrap;
 }
 
 .sidebar-right__views strong {
