@@ -23,10 +23,7 @@
 
   {% for moment in moments_sorted %}
     {% assign mid = moment.moment_id | default: moment.slug %}
-    {% assign moment_time = moment.time %}
-    {% if moment_time == nil or moment_time == "" %}
-      {% assign moment_time = moment.date | date: "%H:%M" %}
-    {% endif %}
+    {% assign moment_time = moment.time | default: "" %}
     {% assign is_first_moment = forloop.first %}
     {% assign image_alt = moment.alt_zh | default: '记录照片' %}
     {% if page.lang != "zh" %}
@@ -71,7 +68,7 @@
         <div class="moment__content">
           <div class="moment__content-head">
             <span class="moment__heading">{{ lbl_my_note }}</span>
-            <time class="moment__when" datetime="{{ moment.date | date: "%Y-%m-%d" }}T{{ moment_time }}">{{ moment.date | date: "%Y-%m-%d" }} {{ moment_time }}</time>
+            <time class="moment__when" datetime="{{ moment.date | date: "%Y-%m-%d" }}{% if moment_time != "" %}T{{ moment_time }}{% endif %}">{{ moment.date | date: "%Y-%m-%d" }}{% if moment_time != "" %} {{ moment_time }}{% endif %}</time>
           </div>
           <div class="moment__note" lang="zh-CN">
             <span class="moment__lang">中文</span>
