@@ -30,7 +30,7 @@ About me
 最新动态
 ======
 * [>> [博客] **光子晶体仿真教程1：使用开源工具 MEEP（MPB）仿真光子晶体和光子晶体缺陷波导** <<](https://paoe-dejili.github.io/zh/posts/2026/12/Introduction-4/)
-* [>> [记录] **照片时间线已更新：16 条日期记录** <<](https://paoe-dejili.github.io/zh/moments/)
+* [>> [记录] **照片时间线已更新** <<](https://paoe-dejili.github.io/zh/moments/)
 
 ***
 

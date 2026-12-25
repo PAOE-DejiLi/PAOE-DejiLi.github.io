@@ -40,7 +40,7 @@ On this website I will share my experience in analyzing photonic nanostructures 
 Anything new:
 ======
 * [>> [Blog] **Photonic crystal simulation tutorial 1: Simulating photonic crystals and photonic crystal defect waveguides with the open-source tool MEEP (MPB)** <<](https://paoe-dejili.github.io/posts/2026/12/Introduction-4/)
-* [>> [Moments] **Photo timeline updated: 16 dated entries** <<](https://paoe-dejili.github.io/moments/)
+* [>> [Moments] **Photo timeline updated** <<](https://paoe-dejili.github.io/moments/)
 <!-- * [>> [Blog] **Papers of great help to numerical analysis** <<](https://paoe-dejili.github.io/posts/2023/10/Introduction-3/) -->
 <!-- * [>> [Research Record] A talk is given on XXX conference <<](https://paoe-dejili.github.io//posts/xxxxx) -->
 
